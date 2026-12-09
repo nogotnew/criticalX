@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "criticalx",
+  "version": "${version}",
+  "name": "CriticalX",
+  "description": "Client-side PvP HUD and utility client for Minecraft 1.21.11.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.criticalx.CriticalXClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "criticalx.mixins.json"
+  ]
+}
